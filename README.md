@@ -1,76 +1,78 @@
 <div align="center">
-  
-# 👋 Hello World, I'm Kevin!
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF00&center=true&vCenter=true&random=false&width=435&lines=Cybersecurity;Software+Developer;Lifelong+Learner)](https://git.io/typing-svg)
+# Kevin Dsouza
 
----
+**Datacenter Manager, Internal Tooling & Automation @ Sendblue**
 
-### 🚀 About Me
+Building at the intersection of infrastructure, software engineering, and applied AI.
 
-Datacenter Manager, Internal Tooling & Automation @ **SendBlue** with a passion for **Cybersecurity, Infrastructure Automation, and Networking**.
+[Portfolio](https://kevindsouza.dev/) · [LinkedIn](https://www.linkedin.com/in/kevindsouza03/)
 
-[Portfolio](https://kevindsouza.dev/) | [LinkedIn](https://www.linkedin.com/in/kevindsouza03/) 
+</div>
 
----
+## ⚡ What I build at Sendblue
 
-### 💻 Tech Stack
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![AppleScript](https://img.shields.io/badge/AppleScript-999999?style=for-the-badge&logo=apple&logoColor=white)
-
-### Frameworks & Libraries
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Infrastructure & Cloud
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
-
-### Operating Systems
-
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
-### Networking & Security
-
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white)
-![Ubiquiti](https://img.shields.io/badge/Ubiquiti-0559C9?style=for-the-badge&logo=ubiquiti&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-### Databases
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
----
-
-### 🌟 Fun Facts
-
-- I have a dog named Scarlet!
----
+- **Proactive reliability** — Catch problems before clients and stakeholders do.
+- **Fleet engineering** — Build health checks, automate diagnostics, and simplify recovery.
+- **Applied AI** — Build agents, evaluate their decisions, and drive AI adoption across workflows.
+- **Product engineering** — Ship web apps, desktop tools, and native applications. Quick actions, hidden depth.
+- **Cross-functional automation** — Work directly with teams to turn bottlenecks into software.
+- **Systems design** — Engineer for performance, resilience, and scale.
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KevinDsouza03&color=blueviolet&style=flat-square">
+  <strong>Make reliability boring.<br>
+  Make complexity invisible.<br>
+  Scale teams with software.</strong>
 </p>
+
+---
+
+## 💻 Tech stack
+
+**AI & agents**
+
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-155B54?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude_Code-B7502F?style=flat-square&logo=claude&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-155B54?style=flat-square&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-343944?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Agent evals](https://img.shields.io/badge/Agent_evals-27588F?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-5C469C?style=flat-square)
+![Qwen3](https://img.shields.io/badge/Qwen3-6152C3?style=flat-square&logo=qwen&logoColor=white)
+![llama.cpp](https://img.shields.io/badge/llama.cpp-414A5B?style=flat-square)
+
+**Full-stack & native apps**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-00796D?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169A1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-075888?style=flat-square&logo=sqlite&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-C63B1D?style=flat-square&logo=swift&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-262F45?style=flat-square&logo=electron&logoColor=9FEAF9)
+
+**Infrastructure & networking**
+
+![Ubiquiti](https://img.shields.io/badge/Ubiquiti-0559C9?style=flat-square&logo=ubiquiti&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![macOS](https://img.shields.io/badge/macOS-282C34?style=flat-square&logo=apple&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-356C51?style=flat-square&logo=gnubash&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1769C6?style=flat-square&logo=docker&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-9F2329?style=flat-square&logo=ansible&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-B9500C?style=flat-square&logo=cloudflare&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-343944?style=flat-square&logo=tailscale&logoColor=white)
+![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
+
+**Testing & integrations** · pytest, Playwright, XCTest, GraphQL, OpenAPI, Linear
+
+**Previous projects** · [RAG with LangChain and Chroma](https://github.com/CTP-AKP/AKP_Data_Science/blob/main/OpenAIRecommender.py) · [TimeLens](https://github.com/KevinDsouza03/TimeLens) · [WireGuard homelab](https://github.com/KevinDsouza03/kevindsouza03.react/blob/main/content/posts/building-tailscale-style-wireguard-vpn.md)
+
+---
+
+<div align="center">
+
+🐾 I have a dog named **Scarlet**!
+
+![Profile views](https://komarev.com/ghpvc/?username=KevinDsouza03&color=blueviolet&style=flat-square)
 
 </div>
