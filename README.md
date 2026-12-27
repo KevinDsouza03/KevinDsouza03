@@ -4,7 +4,7 @@
 
 **Datacenter Manager, Internal Tooling & Automation @ Sendblue**
 
-I lead a datacenter team and build the software we use to run the fleet.
+I lead a datacenter team and build the software we use to create and manage the fleet.
 
 [Portfolio](https://kevindsouza.dev/) · [LinkedIn](https://www.linkedin.com/in/kevindsouza03/)
 
@@ -31,37 +31,43 @@ I lead a datacenter team and build the software we use to run the fleet.
 
 **AI & agents**
 
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-155B54?style=flat-square)
-![Claude Code](https://img.shields.io/badge/Claude_Code-B7502F?style=flat-square&logo=claude&logoColor=white)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-155B54?style=flat-square&logo=openai&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-343944?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-![Agent evals](https://img.shields.io/badge/Agent_evals-27588F?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-5C469C?style=flat-square)
-![Qwen3](https://img.shields.io/badge/Qwen3-6152C3?style=flat-square&logo=qwen&logoColor=white)
-![llama.cpp](https://img.shields.io/badge/llama.cpp-414A5B?style=flat-square)
+<p>
+  <img src="assets/badges/openai-api.svg" alt="OpenAI API" width="73" height="20">
+  <img src="assets/badges/claude-code.svg" alt="Claude Code" width="97" height="20">
+  <img src="assets/badges/openai-codex.svg" alt="OpenAI Codex" width="89" height="20">
+  <img src="assets/badges/mcp.svg" alt="MCP" width="51" height="20">
+  <img src="assets/badges/agent-evals.svg" alt="Agent evals" width="75" height="20">
+  <img src="assets/badges/rag.svg" alt="RAG" width="33" height="20">
+  <img src="assets/badges/qwen3.svg" alt="Qwen3" width="67" height="20">
+  <img src="assets/badges/llama-cpp.svg" alt="llama.cpp" width="63" height="20">
+</p>
 
 **Full-stack & native apps**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-00796D?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169A1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-075888?style=flat-square&logo=sqlite&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-C63B1D?style=flat-square&logo=swift&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-262F45?style=flat-square&logo=electron&logoColor=9FEAF9)
+<p>
+  <img src="assets/badges/python.svg" alt="Python" width="67" height="20">
+  <img src="assets/badges/typescript.svg" alt="TypeScript" width="87" height="20">
+  <img src="assets/badges/react.svg" alt="React" width="59" height="20">
+  <img src="assets/badges/fastapi.svg" alt="FastAPI" width="69" height="20">
+  <img src="assets/badges/postgresql.svg" alt="PostgreSQL" width="91" height="20">
+  <img src="assets/badges/sqlite.svg" alt="SQLite" width="65" height="20">
+  <img src="assets/badges/swift.svg" alt="Swift" width="55" height="20">
+  <img src="assets/badges/electron.svg" alt="Electron" width="73" height="20">
+</p>
 
 **Infrastructure & networking**
 
-![Ubiquiti](https://img.shields.io/badge/Ubiquiti-0559C9?style=flat-square&logo=ubiquiti&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![macOS](https://img.shields.io/badge/macOS-282C34?style=flat-square&logo=apple&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-356C51?style=flat-square&logo=gnubash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1769C6?style=flat-square&logo=docker&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-9F2329?style=flat-square&logo=ansible&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-B9500C?style=flat-square&logo=cloudflare&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-343944?style=flat-square&logo=tailscale&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
+<p>
+  <img src="assets/badges/ubiquiti.svg" alt="Ubiquiti" width="71" height="20">
+  <img src="assets/badges/linux.svg" alt="Linux" width="57" height="20">
+  <img src="assets/badges/macos.svg" alt="macOS" width="67" height="20">
+  <img src="assets/badges/bash.svg" alt="Bash" width="55" height="20">
+  <img src="assets/badges/docker.svg" alt="Docker" width="67" height="20">
+  <img src="assets/badges/ansible.svg" alt="Ansible" width="67" height="20">
+  <img src="assets/badges/cloudflare.svg" alt="Cloudflare" width="83" height="20">
+  <img src="assets/badges/tailscale.svg" alt="Tailscale" width="75" height="20">
+  <img src="assets/badges/wireguard.svg" alt="WireGuard" width="87" height="20">
+</p>
 
 **Testing & integrations** · pytest, Playwright, XCTest, GraphQL, OpenAPI, Linear
 
