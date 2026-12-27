@@ -4,7 +4,7 @@
 
 **Datacenter Manager, Internal Tooling & Automation @ Sendblue**
 
-Building at the intersection of infrastructure, software engineering, and applied AI.
+I lead a datacenter team and build the software we use to run the fleet.
 
 [Portfolio](https://kevindsouza.dev/) · [LinkedIn](https://www.linkedin.com/in/kevindsouza03/)
 
@@ -12,12 +12,12 @@ Building at the intersection of infrastructure, software engineering, and applie
 
 ## ⚡ What I build at Sendblue
 
-- **Proactive reliability** — Catch problems before clients and stakeholders do.
-- **Fleet engineering** — Build health checks, automate diagnostics, and simplify recovery.
-- **Applied AI** — Build agents, evaluate their decisions, and drive AI adoption across workflows.
-- **Product engineering** — Ship web apps, desktop tools, and native applications. Quick actions, hidden depth.
-- **Cross-functional automation** — Work directly with teams to turn bottlenecks into software.
-- **Systems design** — Engineer for performance, resilience, and scale.
+- **Proactive reliability** — Build fleet health checks that catch issues before clients and stakeholders notice.
+- **Applied AI** — Build agents that use local models to flag missed follow-ups and quote the original request.
+- **AI adoption** — Test agents on past tickets and let operators approve sensitive actions.
+- **Product engineering** — Ship web, desktop, and native apps. Quick actions, hidden depth.
+- **Cross-team automation** — Ask teams where they lose time, then automate the repetitive work.
+- **Infrastructure & systems** — Automate diagnostics and make recovery safe to retry.
 
 <p align="center">
   <strong>Make reliability boring.<br>
